@@ -1,0 +1,176 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+.bg-container {
+  background-color: #9ba9eb;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* LOGO */
+.bg-container > img {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+/* ADD PASSWORD CARD */
+.card-container {
+  background-color: #5763a5;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card-container h1 {
+  color: #ffffff;
+}
+
+/* INPUT BOX */
+.input-Items {
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+}
+
+.input-Items img {
+  width: 20px;
+  margin-right: 10px;
+}
+
+.input-Items input {
+  border: none;
+  outline: none;
+  flex-grow: 1;
+}
+
+/* ADD BUTTON */
+button[type='submit'] {
+  background-color: #0b69ff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  align-self: flex-end;
+}
+
+/* PASSWORD IMAGE */
+.card-container > img {
+  width: 100%;
+  max-width: 300px;
+  align-self: center;
+}
+
+/* PASSWORD LIST HEADER */
+.Password-container {
+  background-color: #5763a5;
+  margin-top: 20px;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.password-search-items {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.password-search-items h1 {
+  color: #ffffff;
+  font-size: 18px;
+}
+
+.list-length {
+  background-color: #ffffff;
+  color: #5763a5;
+  padding: 2px 8px;
+  border-radius: 10px;
+  margin-left: 8px;
+}
+
+/* SEARCH */
+.search-container {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.search-container img {
+  width: 20px;
+}
+
+.search-container input {
+  border: none;
+  outline: none;
+  margin-left: 5px;
+}
+
+/* CHECKBOX */
+.checkBoxButton {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin: 10px 0;
+  color: #ffffff;
+}
+
+.checkBoxButton label {
+  margin-left: 8px;
+}
+
+/* PASSWORD LIST */
+ul {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* NO PASSWORDS */
+.no-passwords-container {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.no-passwords-img {
+  width: 250px;
+}
+
+@media screen and (min-width: 768px) {
+  .card-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  ul {
+    justify-content: flex-start;
+  }
+
+  .list-container {
+    width: 45%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .list-container {
+    width: 48%;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .list-container {
+    width: 30%;
+  }
+}
+
